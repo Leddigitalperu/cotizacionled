@@ -1,0 +1,223 @@
+===========================================
+COMANDOS PARA COPIAR Y PEGAR
+===========================================
+
+📁 PASO 1: CREAR PROYECTO
+---------------------------
+
+# Windows (CMD o PowerShell)
+mkdir cotizador-publicitario
+cd cotizador-publicitario
+code .
+
+# Mac/Linux (Terminal)
+mkdir cotizador-publicitario
+cd cotizador-publicitario
+code .
+
+
+📁 PASO 2: CREAR ESTRUCTURA (En terminal de VS Code)
+-----------------------------------------------------
+
+# Windows
+mkdir src\app\components\ui
+mkdir src\styles
+mkdir public
+
+# Mac/Linux
+mkdir -p src/app/components/ui
+mkdir -p src/styles
+mkdir -p public
+
+
+📦 PASO 3: INSTALAR DEPENDENCIAS
+----------------------------------
+
+npm install
+
+
+🎮 PASO 4: EJECUTAR LOCALMENTE
+--------------------------------
+
+npm run dev
+
+# Abrir en navegador:
+# http://localhost:5173
+
+
+📱 PASO 5: VER EN MÓVIL (misma WiFi)
+--------------------------------------
+
+npm run dev -- --host
+
+# Buscar la línea que dice:
+# Network: http://192.168.X.X:5173/
+# Abre esa URL en tu celular
+
+
+🏗️ PASO 6: COMPILAR PRODUCCIÓN
+--------------------------------
+
+npm run build
+
+
+🌐 PASO 7: SUBIR A VERCEL
+---------------------------
+
+# Instalar Vercel CLI
+npm install -g vercel
+
+# Login
+vercel login
+
+# Deploy (primera vez)
+vercel
+
+# Deploy a producción
+vercel --prod
+
+
+🔄 PASO 8: ACTUALIZAR EN VERCEL
+---------------------------------
+
+# Después de hacer cambios en el código
+vercel --prod
+
+
+🐛 PASO 9: SI ALGO FALLA
+--------------------------
+
+# Limpiar e reinstalar dependencias
+rm -rf node_modules package-lock.json
+npm install
+
+# O en Windows:
+rmdir /s /q node_modules
+del package-lock.json
+npm install
+
+
+🔍 PASO 10: VERIFICAR INSTALACIONES
+------------------------------------
+
+# Verificar Node.js
+node --version
+
+# Verificar npm
+npm --version
+
+# Verificar Git (opcional)
+git --version
+
+
+📊 PASO 11: GIT (Opcional pero recomendado)
+--------------------------------------------
+
+# Inicializar repositorio
+git init
+
+# Agregar archivos
+git add .
+
+# Primer commit
+git commit -m "Initial commit - Cotizador publicitario"
+
+# Conectar con GitHub (reemplaza la URL)
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/cotizador-publicitario.git
+git push -u origin main
+
+# Commits futuros
+git add .
+git commit -m "Descripción de cambios"
+git push
+
+
+🔧 COMANDOS ÚTILES ADICIONALES
+--------------------------------
+
+# Ver qué puerto está usando
+npm run dev
+
+# Usar otro puerto (si 5173 está ocupado)
+npm run dev -- --port 3000
+
+# Limpiar caché de Vite
+npm run dev -- --force
+
+# Ver preview del build
+npm run preview
+
+# Listar paquetes instalados
+npm list --depth=0
+
+# Actualizar dependencias
+npm update
+
+
+⚡ ATAJOS DE TECLADO EN VS CODE
+--------------------------------
+
+Ctrl + Ñ          = Abrir/cerrar terminal
+Ctrl + `          = Abrir/cerrar terminal (alternativo)
+Ctrl + S          = Guardar archivo
+Ctrl + P          = Buscar archivo
+Ctrl + Shift + P  = Paleta de comandos
+Ctrl + B          = Mostrar/ocultar sidebar
+Ctrl + F          = Buscar en archivo
+Ctrl + H          = Buscar y reemplazar
+Ctrl + /          = Comentar/descomentar línea
+Alt + ↑/↓         = Mover línea arriba/abajo
+Shift + Alt + ↓   = Duplicar línea
+
+
+🎨 PERSONALIZACIÓN RÁPIDA
+---------------------------
+
+# Cambiar precios:
+# Editar: src/app/components/QuoteCalculator.tsx
+# Buscar: PRODUCT_PRICES
+
+# Cambiar colores:
+# Editar: src/styles/theme.css
+
+# Cambiar título de página:
+# Editar: index.html
+# Buscar: <title>
+
+
+📱 CONFIGURAR COMO PWA (Futuro)
+---------------------------------
+
+# Instalar Vite PWA plugin
+npm install vite-plugin-pwa -D
+
+# Configurar en vite.config.ts
+# (Requiere configuración adicional)
+
+
+===========================================
+FIN DE COMANDOS
+===========================================
+
+💡 TIPS:
+
+1. Copia cada comando de uno en uno
+2. Pega en la terminal de VS Code
+3. Presiona Enter para ejecutar
+4. Espera a que termine antes del siguiente
+5. Lee los mensajes de error si aparecen
+
+📞 SOPORTE:
+
+Si algo no funciona:
+1. Lee el mensaje de error completo
+2. Busca en Google el error específico
+3. Revisa SETUP.md para soluciones comunes
+4. Verifica que copiaste todos los archivos
+
+🎉 ¡ÉXITO!
+
+Una vez que ejecutes "npm run dev" y veas
+la aplicación en http://localhost:5173,
+¡habrás terminado!
